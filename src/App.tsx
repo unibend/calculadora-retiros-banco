@@ -14,7 +14,7 @@ const ERROR_MESSAGES: Record<WithdrawalErrorCode, string> = {
 };
 
 export default function App() {
-  const [rawInput, setRawInput] = useState<string>('1000');
+  const [rawInput, setRawInput] = useState<string>('');
   const [copied, setCopied] = useState<boolean>(false);
   const [showDetails, setShowDetails] = useState<boolean>(false);
 
