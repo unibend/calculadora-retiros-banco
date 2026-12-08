@@ -18,7 +18,7 @@ export default defineConfig(() => {
           name: 'Calculadora de Retiro',
           short_name: 'Retiro Bs.',
           description:
-            'Calculadora offline de retiros en Bolivianos (Bs.) con comisión del 0.30% y mínimo de 14.00 Bs.',
+            'Calculadora offline de retiros en Bolívares (Bs.) con comisión del 0.30% y mínimo de 14.00 Bs.',
           theme_color: '#0b0f14',
           background_color: '#0b0f14',
           display: 'standalone',
