@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+bun.lock
+
+# Build & PWA dev outputs
+dist/
+dev-dist/
+build/
+coverage/
+
+# Environment & local tools
+.env*
+.vercel/
+.aistudio/
+metadata.json
+
+# Original reference attachment (not needed for app)
+public/assets/aistudio/
+
+# Logs & OS / editor files
+*.log
+npm-debug.log*
+.DS_Store
+.vscode/
+.idea/

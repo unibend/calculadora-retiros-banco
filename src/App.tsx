@@ -1,5 +1,7 @@
 import { useEffect, useId, useMemo, useRef, useState } from 'react';
 import { AlertCircle, Check, ChevronDown, Copy, X } from 'lucide-react';
+import { OfflineBanner } from './components/OfflineBanner';
+import { PWAInstallButton } from './components/PWAInstallButton';
 import {
   calculateWithdrawal,
   formatCentsDisplay,
@@ -69,10 +71,11 @@ export default function App() {
   return (
     <div className="min-h-dvh flex flex-col">
       <header className="sticky top-0 z-30 border-b divider-hairline bg-[var(--bg-canvas)]/90 backdrop-blur-md">
-        <div className="max-w-3xl mx-auto px-4 sm:px-6 h-14 flex items-center">
+        <div className="max-w-3xl mx-auto px-4 sm:px-6 h-14 flex items-center justify-between gap-4">
           <span className="text-base sm:text-lg font-semibold tracking-tight whitespace-nowrap shrink-0">
             Calculadora de Retiro
           </span>
+          <PWAInstallButton />
         </div>
       </header>
 
@@ -297,6 +300,7 @@ export default function App() {
               </div>
             )}
           </div>
+          <OfflineBanner />
         </section>
       </main>
     </div>
